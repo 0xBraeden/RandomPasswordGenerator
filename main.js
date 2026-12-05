@@ -21,6 +21,6 @@ let pass1 = document.getElementById("pass1")
 let pass2 = document.getElementById("pass2")
 
 btnPress.addEventListener("click", function() {
-    pass1.innerHTML = randomPassword()
-    pass2.innerHTML = randomPassword()
+    pass1.textContent = randomPassword()
+    pass2.textContent = randomPassword()
 })
